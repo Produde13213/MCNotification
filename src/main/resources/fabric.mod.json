@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mcnotification",
+  "version": "${version}",
+  "name": "MCNotification",
+  "description": "Server-side private messages with on-screen Action Bar notifications.",
+  "authors": [
+    "Produde13213"
+  ],
+  "contact": {
+    "sources": "https://github.com/Produde13213/MCNotification"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.produde13213.mcnotification.MCNotification"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
